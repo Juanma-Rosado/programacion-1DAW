@@ -1,0 +1,22 @@
+# Compilados
+*.class
+bin/
+out/
+target/
+
+# Solo se versionan los .jar de las carpetas lib/
+*.jar
+!**/lib/*.jar
+
+# Eclipse (.project y .classpath sí se versionan para poder importar los proyectos)
+.metadata/
+.settings/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Sistema
+Thumbs.db
+.DS_Store
