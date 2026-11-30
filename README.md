@@ -51,3 +51,12 @@ Objetos, métodos, paquetes y `String`. Varios usan clases que nos dieron en cla
 |---|---|
 | [actividad301](Tema3-Estructuras-de-Control/actividad301) | Condicionales: IMC, ecuaciones de 2.º grado, bisiestos, triángulos… |
 | [actividad302](Tema3-Estructuras-de-Control/actividad302) | Bucles: primos, factorial, divisores, tablas de multiplicar… |
+| [actividad303](Tema3-Estructuras-de-Control/actividad303) | Excepciones: pedir números hasta que sean válidos |
+| [actividad305](Tema3-Estructuras-de-Control/actividad305) | Caja registradora con descuentos |
+
+### [Tema 4 · Clases](Tema4-Clases)
+Definir clases propias con sus atributos y usarlas desde otro programa.
+
+| Proyecto | Qué hace |
+|---|---|
+| [actividad401](Tema4-Clases/actividad401) | Atributos: pizzas, personas, lavadoras, figuras, intervalos de tiempo y fracciones |
