@@ -61,6 +61,3 @@ Definir clases propias con sus atributos y usarlas desde otro programa.
 | Proyecto | Qué hace |
 |---|---|
 | [actividad401](Tema4-Clases/actividad401) | Atributos: pizzas, personas, lavadoras, figuras, intervalos de tiempo y fracciones |
-| [actividad402](Tema4-Clases/actividad402) | Clases con constructores y métodos: pizzas, personas, lavadoras, figuras, tarjeta regalo… |
-| [actividad403](Tema4-Clases/actividad403) | Las mismas clases con excepciones propias |
-| [actividad404](Tema4-Clases/actividad404) | Enumerados: semáforo, calendario, pedidos, baraja y máquina expendedora |
