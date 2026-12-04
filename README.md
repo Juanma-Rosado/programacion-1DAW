@@ -53,7 +53,7 @@ Objetos, métodos, paquetes y `String`. Varios usan clases que nos dieron en cla
 | [actividad302](Tema3-Estructuras-de-Control/actividad302) | Bucles: primos, factorial, divisores, tablas de multiplicar… |
 | [actividad303](Tema3-Estructuras-de-Control/actividad303) | Excepciones: pedir números hasta que sean válidos |
 | [actividad305](Tema3-Estructuras-de-Control/actividad305) | Caja registradora con descuentos |
-| [GestionMatriculasApp](Tema3-Estructuras-de-Control/GestionMatriculasApp) | Matrículas con becas según la nota y recargo por material |
+| [GestionMatriculasApp](Tema3-Estructuras-de-Control/GestionMatriculasApp) | Examen del tema: matrículas con becas según la nota y recargo por material |
 
 ### [Tema 4 · Clases](Tema4-Clases)
 Definir clases propias con sus atributos y usarlas desde otro programa.
