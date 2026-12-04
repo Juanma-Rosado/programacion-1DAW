@@ -53,6 +53,7 @@ Objetos, métodos, paquetes y `String`. Varios usan clases que nos dieron en cla
 | [actividad302](Tema3-Estructuras-de-Control/actividad302) | Bucles: primos, factorial, divisores, tablas de multiplicar… |
 | [actividad303](Tema3-Estructuras-de-Control/actividad303) | Excepciones: pedir números hasta que sean válidos |
 | [actividad305](Tema3-Estructuras-de-Control/actividad305) | Caja registradora con descuentos |
+| [GestionMatriculasApp](Tema3-Estructuras-de-Control/GestionMatriculasApp) | Matrículas con becas según la nota y recargo por material |
 
 ### [Tema 4 · Clases](Tema4-Clases)
 Definir clases propias con sus atributos y usarlas desde otro programa.
@@ -60,3 +61,6 @@ Definir clases propias con sus atributos y usarlas desde otro programa.
 | Proyecto | Qué hace |
 |---|---|
 | [actividad401](Tema4-Clases/actividad401) | Atributos: pizzas, personas, lavadoras, figuras, intervalos de tiempo y fracciones |
+| [actividad402](Tema4-Clases/actividad402) | Clases con constructores y métodos: pizzas, personas, lavadoras, figuras, tarjeta regalo… |
+| [actividad403](Tema4-Clases/actividad403) | Las mismas clases con excepciones propias |
+| [actividad404](Tema4-Clases/actividad404) | Enumerados: semáforo, calendario, pedidos, baraja y máquina expendedora |
